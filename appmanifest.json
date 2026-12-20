@@ -1,0 +1,22 @@
+{
+	"name": "Fixpc",
+	"short_name": "Fixpc",
+	"description": "",
+	"start_url": "index.html",
+	"display": "fullscreen",
+	"orientation": "landscape",
+	"background_color": "#ffffff",
+	"icons": [
+		{
+			"src": "icons/icon-16.png",
+			"sizes": "738x301",
+			"type": "image/png"
+		},
+		{
+			"src": "icons/icon-32.png",
+			"sizes": "2066x514",
+			"type": "image/png"
+		}
+	],
+	"screenshots": []
+}
